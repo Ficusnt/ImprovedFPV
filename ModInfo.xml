@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+
+<xml>
+	<Name value="ImprovedFPV" />
+	<DisplayName value="Custom FPV fov" />
+	<Description value="Lets you set viewmodel fov and aim" />
+	<Author value="Ficus" />
+	<Version value="1.0" />
+</xml>

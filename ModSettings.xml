@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModSettings>
+  <Global>
+    <Tab name="FovSettings" displayKey="CustomFovSettingsTabName" tooltipKey="">
+      <Category name="Main" displayKey="CustomFovSettingsMainCategoryName" tooltipKey="">
+        <Slider name="FovValue" displayKey="CustomFovSettingsValueName" tooltipKey="CustomFovSettingsValueDesc" defaultValue="45">
+          <Property increment="1" minValue="15" maxValue="179" type="incrementalValuesInt" />
+        </Slider>
+        <Slider name="AimFovValue" displayKey="CustomAimFovSettingsValueName" tooltipKey="CustomAimFovSettingsValueDesc" defaultValue="45">
+          <Property increment="1" minValue="15" maxValue="179" type="incrementalValuesInt" />
+        </Slider>
+      </Category>
+    </Tab>
+  </Global>
+  <World />
+</ModSettings>
